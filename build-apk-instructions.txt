@@ -1,0 +1,3 @@
+Этот архив не является APK.
+Откройте проект в Android Studio и выполните Build → Build APK(s).
+Файл для установки появится в app/build/outputs/apk/debug/app-debug.apk
